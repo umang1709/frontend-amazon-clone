@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies (if you add npm later)
+node_modules/
+
+# Build / env (if needed later)
+dist/
+.env
+.env.local
